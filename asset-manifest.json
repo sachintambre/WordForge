@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/WordForge/static/css/main.ef3486a8.css",
+    "main.js": "/WordForge/static/js/main.2ccda83e.js",
+    "static/js/453.df8473c5.chunk.js": "/WordForge/static/js/453.df8473c5.chunk.js",
+    "index.html": "/WordForge/index.html",
+    "main.ef3486a8.css.map": "/WordForge/static/css/main.ef3486a8.css.map",
+    "main.2ccda83e.js.map": "/WordForge/static/js/main.2ccda83e.js.map",
+    "453.df8473c5.chunk.js.map": "/WordForge/static/js/453.df8473c5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ef3486a8.css",
+    "static/js/main.2ccda83e.js"
+  ]
+}
