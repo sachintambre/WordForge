@@ -1,70 +1,185 @@
-# Getting Started with Create React App
+# WordForge – Word Board Solver
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+<p align="center">
+  <strong>Build. Explore. Solve.</strong>
+</p>
 
-## Available Scripts
+<p align="center">
+  An interactive React.js application that discovers valid English words hidden inside custom letter boards.
+</p>
 
-In the project directory, you can run:
+<p align="center">
+  <a href="https://sachintambre.github.io/WordForge/">Live Demo</a> ·
+  <a href="https://github.com/sachintambre/WordForge">GitHub Repository</a>
+</p>
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## About WordForge
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+**WordForge** is an interactive word puzzle-solving application designed to discover English words from a custom letter grid.
 
-### `npm test`
+Users can create their own letter boards, choose board dimensions, enter letters, block unavailable cells, and automatically discover valid words using an intelligent dictionary-based search algorithm.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+WordForge goes beyond simply finding words. It also highlights the exact path of each discovered word, provides detailed result analytics, and allows users to explore word definitions and vocabulary.
 
-### `npm run build`
+## Features
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Custom Letter Board
+- Create customizable boards from 4×4 to 10×10.
+- Enter letters manually into individual cells.
+- Block and unblock unavailable cells.
+- Track board completion progress.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Intelligent Word Solver
+- Finds valid English words using a dictionary-based Trie algorithm.
+- Supports eight-direction movement:
+  - Horizontal
+  - Vertical
+  - Diagonal
+- Prevents reusing the same cell within a word.
+- Avoids blocked cells during word searches.
+- Displays the exact letter path for each discovered word.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Advanced Results Dashboard
+- Total number of discovered words.
+- Longest and shortest words.
+- Average word length.
+- Search discovered words.
+- Filter words by length.
+- Sort results alphabetically or by word length.
+- Visual word-length distribution.
+- Interactive word selection with board path highlighting.
 
-### `npm run eject`
+### Vocabulary Explorer
+- Word definitions and parts of speech.
+- Phonetic spelling.
+- Audio pronunciation when available.
+- Example sentences.
+- Synonyms and antonyms when available.
+- Dictionary source references.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### User Interface
+- Professional and responsive interface.
+- Light and dark modes.
+- Interactive board highlighting.
+- Organized dashboard and analytics.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## How It Works
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+1. Choose the number of rows and columns.
+2. Enter letters into the board.
+3. Mark unavailable cells as blocked.
+4. Click **Find Words**.
+5. Explore the discovered words in the results dashboard.
+6. Select a word to highlight its exact path.
+7. Explore its definition and vocabulary details.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Technology Stack
 
-## Learn More
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| JavaScript | Application logic |
+| HTML5 | Application structure |
+| CSS3 | Styling and responsive design |
+| Trie Data Structure | Efficient dictionary prefix searching |
+| DFS / Backtracking | Word traversal algorithm |
+| an-array-of-english-words | English word dictionary |
+| Free Dictionary API | Word definitions and pronunciation |
+| Git & GitHub | Version control |
+| GitHub Pages | Application deployment |
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Installation and Setup
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Prerequisites
+- Node.js
+- npm
+- Git
 
-### Code Splitting
+### Clone the Repository
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```bash
+git clone https://github.com/sachintambre/WordForge.git
+```
 
-### Analyzing the Bundle Size
+### Navigate to the Project
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+cd WordForge
+```
 
-### Making a Progressive Web App
+### Install Dependencies
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+```bash
+npm install
+```
 
-### Advanced Configuration
+### Start the Development Server
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+```bash
+npm start
+```
 
-### Deployment
+Open the application at:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```text
+http://localhost:3000
+```
 
-### `npm run build` fails to minify
+## Live Demo
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Try WordForge here:
+
+**https://sachintambre.github.io/WordForge/**
+
+## Project Structure
+
+```text
+WordForge/
+├── public/
+│   ├── favicon.jpg
+│   └── index.html
+├── src/
+│   ├── engine/
+│   │   ├── dictionary.js
+│   │   ├── dictionaryApi.js
+│   │   ├── trie.js
+│   │   └── wordSolver.js
+│   ├── App.js
+│   ├── App.css
+│   ├── index.css
+│   └── index.js
+├── package.json
+└── README.md
+```
+
+## Deployment
+
+WordForge is hosted using GitHub Pages.
+
+To deploy an updated version:
+
+```bash
+npm run deploy
+```
+
+## Future Scope
+
+Potential areas for future development include:
+- Image-based letter board recognition.
+- Additional puzzle formats.
+- Enhanced solving and analysis capabilities.
+
+## Author
+
+**Sachin Tambre**
+
+- GitHub: [sachintambre](https://github.com/sachintambre)
+- LinkedIn: [Sachin Tambre](https://www.linkedin.com/in/sachin-tambre-309732217/)
+
+---
+
+<p align="center">
+  <strong>WordForge – Build · Explore · Solve</strong>
+</p>
